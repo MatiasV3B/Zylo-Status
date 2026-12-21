@@ -2,16 +2,8 @@
   "zylo-api-health": {
     "id": "zylo-api-health",
     "name": "Zylo API Health",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:36.040Z",
-        "up": true,
-        "ping": 266,
-        "msg": "Operational (HTTP 200)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:02.941Z",
         "up": true,
@@ -243,22 +235,22 @@
         "msg": "Operational (HTTP 200)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.497Z",
+        "up": false,
+        "ping": 213,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-qwen-3-7": {
     "id": "model-qwen-3-7",
     "name": "Qwen 3.7 Max Thinking",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.178Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": true,
@@ -490,22 +482,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.498Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-nova": {
     "id": "model-nova",
     "name": "Amazon Nova Fast",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.178Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": true,
@@ -737,22 +729,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.498Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-deepseek-v3": {
     "id": "model-deepseek-v3",
     "name": "DeepSeek V3 0324",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.456Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.922Z",
         "up": true,
@@ -984,22 +976,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.498Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-deepseek-v3-2": {
     "id": "model-deepseek-v3-2",
     "name": "DeepSeek V3.2",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.177Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": true,
@@ -1231,22 +1223,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.498Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-nemotron": {
     "id": "model-nemotron",
     "name": "Nemotron 3 Super",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.455Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -1478,22 +1470,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.498Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-llama-3-1": {
     "id": "model-llama-3-1",
     "name": "Llama 3.1 8B",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.178Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": true,
@@ -1725,22 +1717,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.498Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gemini-3-1-lite": {
     "id": "model-gemini-3-1-lite",
     "name": "Gemini 3.1 Flash Lite",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.744Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -1972,22 +1964,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.498Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-qwen": {
     "id": "model-qwen",
     "name": "Qwen Coder 30B",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.745Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -2219,22 +2211,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.498Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-qwen-3-6": {
     "id": "model-qwen-3-6",
     "name": "Qwen 3.6 Plus",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.456Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.922Z",
         "up": true,
@@ -2466,22 +2458,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.498Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-mistral": {
     "id": "model-mistral",
     "name": "Mistral Small 3.2 24B",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.177Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": true,
@@ -2713,22 +2705,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.498Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-5-2-codex": {
     "id": "model-gpt-5-2-codex",
     "name": "GPT-5.2 Codex",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.177Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": true,
@@ -2960,22 +2952,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.498Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-codestral-2508": {
     "id": "model-codestral-2508",
     "name": "Codestral 2508",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:38.215Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:07.168Z",
         "up": true,
@@ -3207,22 +3199,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.498Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-llama-4-scout": {
     "id": "model-llama-4-scout",
     "name": "Llama 4 Scout",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.455Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -3454,22 +3446,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.499Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-llama-3-3-70b-instruct": {
     "id": "model-llama-3-3-70b-instruct",
     "name": "Llama 3.3 70B Instruct",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.456Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -3701,22 +3693,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.499Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-glm-5": {
     "id": "model-glm-5",
     "name": "GLM 5",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.177Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": true,
@@ -3948,22 +3940,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.499Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-5-5-pro": {
     "id": "model-gpt-5-5-pro",
     "name": "GPT-5.5 Pro",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.455Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -4195,22 +4187,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.499Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-5-4": {
     "id": "model-gpt-5-4",
     "name": "GPT-5.4",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.102Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:13.755Z",
         "up": true,
@@ -4442,22 +4434,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.499Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-5-4-mini": {
     "id": "model-gpt-5-4-mini",
     "name": "GPT-5.4 Mini",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.177Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": true,
@@ -4689,22 +4681,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.499Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-glm-5-turbo": {
     "id": "model-glm-5-turbo",
     "name": "GLM 5 Turbo",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.456Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -4936,22 +4928,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.499Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-glm-4-7": {
     "id": "model-glm-4-7",
     "name": "GLM 4.7",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.809Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:11.900Z",
         "up": true,
@@ -5183,22 +5175,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.499Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-glm-4-7-flash": {
     "id": "model-glm-4-7-flash",
     "name": "GLM 4.7 Flash",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.177Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": true,
@@ -5430,22 +5422,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.499Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gemini-3-5-flash": {
     "id": "model-gemini-3-5-flash",
     "name": "Gemini 3.5 Flash",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.456Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -5677,22 +5669,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.499Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gemini-3-1-pro-preview": {
     "id": "model-gemini-3-1-pro-preview",
     "name": "Gemini 3.1 Pro (Preview)",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.744Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -5924,22 +5916,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.499Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gemini-2-5-pro": {
     "id": "model-gemini-2-5-pro",
     "name": "Gemini 2.5 Pro",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.809Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:11.900Z",
         "up": true,
@@ -6171,22 +6163,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.499Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-5-3-codex": {
     "id": "model-gpt-5-3-codex",
     "name": "GPT-5.3 Codex",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:38.215Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:07.168Z",
         "up": true,
@@ -6418,22 +6410,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.499Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-claude-opus-4-7": {
     "id": "model-claude-opus-4-7",
     "name": "Claude Opus 4.7",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.455Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -6665,22 +6657,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.499Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-claude-sonnet-4-6": {
     "id": "model-claude-sonnet-4-6",
     "name": "Claude Sonnet 4.6",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.456Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.922Z",
         "up": true,
@@ -6912,22 +6904,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.499Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-claude-opus-4-6": {
     "id": "model-claude-opus-4-6",
     "name": "Claude Opus 4.6",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.456Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -7159,22 +7151,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.500Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-5-5": {
     "id": "model-gpt-5-5",
     "name": "GPT-5.5",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.456Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.922Z",
         "up": true,
@@ -7406,22 +7398,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.500Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-grok-4-20": {
     "id": "model-grok-4-20",
     "name": "Grok 4.20",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.455Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -7653,22 +7645,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.500Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-kimi-k2-6": {
     "id": "model-kimi-k2-6",
     "name": "Kimi K2.6",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.455Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -7900,22 +7892,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.500Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-minimax-m2-5": {
     "id": "model-minimax-m2-5",
     "name": "MiniMax M2.5",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.456Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -8147,22 +8139,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.500Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-qwen3-6-flash": {
     "id": "model-qwen3-6-flash",
     "name": "Qwen 3.6 Flash",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.455Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -8394,22 +8386,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.500Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-qwen3-6-35b-a3b": {
     "id": "model-qwen3-6-35b-a3b",
     "name": "Qwen 3.6 35B A3B",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.456Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.922Z",
         "up": true,
@@ -8641,22 +8633,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.500Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-glm-5-1": {
     "id": "model-glm-5-1",
     "name": "GLM 5.1",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.745Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -8888,22 +8880,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.500Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-5-4-nano": {
     "id": "model-gpt-5-4-nano",
     "name": "GPT 5.4 Nano",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:39.514Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:09.671Z",
         "up": true,
@@ -9135,22 +9127,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.500Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-grok-4-3": {
     "id": "model-grok-4-3",
     "name": "Grok 4.3",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.102Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:13.756Z",
         "up": true,
@@ -9382,22 +9374,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.500Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-kimi-k2-5": {
     "id": "model-kimi-k2-5",
     "name": "Kimi K2.5",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.456Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -9629,22 +9621,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.500Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-minimax-m2-7": {
     "id": "model-minimax-m2-7",
     "name": "MiniMax M2.7",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.455Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -9876,22 +9868,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.500Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-claude-opus-4-8": {
     "id": "model-claude-opus-4-8",
     "name": "Claude Opus 4.8",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.456Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -10123,22 +10115,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.500Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-nanobanana": {
     "id": "model-nanobanana",
     "name": "Nano Banana (Gemini 2.5 Flash Image)",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.745Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — image model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -10368,6 +10360,14 @@
         "up": true,
         "ping": 0,
         "msg": "Stable — image model (policy: not live-probed)",
+        "verified": true,
+        "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.500Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
         "verified": true,
         "maintenance": false
       }
@@ -10376,16 +10376,8 @@
   "model-flux-2": {
     "id": "model-flux-2",
     "name": "Flux 2",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.745Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — image model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -10615,6 +10607,14 @@
         "up": true,
         "ping": 0,
         "msg": "Stable — image model (policy: not live-probed)",
+        "verified": true,
+        "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.500Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
         "verified": true,
         "maintenance": false
       }
@@ -10623,16 +10623,8 @@
   "model-flux-2-max": {
     "id": "model-flux-2-max",
     "name": "Flux 2 Max",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.745Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — image model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -10864,22 +10856,22 @@
         "msg": "Stable — image model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.501Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-5-image-mini": {
     "id": "model-gpt-5-image-mini",
     "name": "GPT-5 Image Mini",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.745Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — image model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -11111,22 +11103,22 @@
         "msg": "Stable — image model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.501Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-5-4-image": {
     "id": "model-gpt-5-4-image",
     "name": "GPT-5.4 Image 2",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.745Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — image model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -11356,6 +11348,14 @@
         "up": true,
         "ping": 0,
         "msg": "Stable — image model (policy: not live-probed)",
+        "verified": true,
+        "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.501Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
         "verified": true,
         "maintenance": false
       }
@@ -11364,16 +11364,8 @@
   "model-imagen-4-0-ultra": {
     "id": "model-imagen-4-0-ultra",
     "name": "GPT-5.4 Image 2",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.745Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — image model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -11605,22 +11597,22 @@
         "msg": "Stable — image model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.501Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gemini-3-1-flash-image": {
     "id": "model-gemini-3-1-flash-image",
     "name": "Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.745Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — excluido del probe por política",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -11852,22 +11844,22 @@
         "msg": "Stable — excluido del probe por política",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.501Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-imagen-4-0": {
     "id": "model-imagen-4-0",
     "name": "Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.745Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — image model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -12099,22 +12091,22 @@
         "msg": "Stable — image model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.501Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gemini-3-pro-image": {
     "id": "model-gemini-3-pro-image",
     "name": "Nano Banana Pro (Gemini 3 Pro Image Preview)",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.745Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — image model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.655Z",
         "up": true,
@@ -12346,22 +12338,22 @@
         "msg": "Stable — image model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.501Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-recraft-v4-1": {
     "id": "model-recraft-v4-1",
     "name": "Recraft V4.1",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.746Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — image model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.655Z",
         "up": true,
@@ -12593,22 +12585,22 @@
         "msg": "Stable — image model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.501Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-recraft-v4-1-pro": {
     "id": "model-recraft-v4-1-pro",
     "name": "Recraft V4.1 Pro",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.746Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — image model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.655Z",
         "up": true,
@@ -12840,22 +12832,22 @@
         "msg": "Stable — image model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.501Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-recraft-v4-1-vector": {
     "id": "model-recraft-v4-1-vector",
     "name": "Recraft V4.1 Vector",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.746Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — image model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.655Z",
         "up": true,
@@ -13087,22 +13079,22 @@
         "msg": "Stable — image model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.501Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-riverflow-v2-pro": {
     "id": "model-riverflow-v2-pro",
     "name": "Riverflow V2 Pro",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.746Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — image model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.655Z",
         "up": true,
@@ -13334,22 +13326,22 @@
         "msg": "Stable — image model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.501Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-seedream-4-5": {
     "id": "model-seedream-4-5",
     "name": "Seedream 4.5",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.746Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — image model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.655Z",
         "up": true,
@@ -13581,22 +13573,22 @@
         "msg": "Stable — image model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.501Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-kimi-k2-7-code": {
     "id": "model-kimi-k2-7-code",
     "name": "Kimi K2.7 Code",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.177Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": true,
@@ -13828,6 +13820,14 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.501Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
@@ -13836,14 +13836,6 @@
     "name": "Nemotron 3 Ultra 550B",
     "uptime": 0,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.177Z",
-        "up": false,
-        "ping": 62,
-        "msg": "Down — HTTP 401: {\"error\":\"Key has been revoked: zk_8…\"}",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": false,
@@ -14075,22 +14067,22 @@
         "msg": "Down — HTTP 401: {\"error\":\"Key has been revoked: zk_8…\"}",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.501Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-claude-fable-5": {
     "id": "model-claude-fable-5",
     "name": "Claude Fable 5",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.745Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -14322,22 +14314,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.501Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-claude-sonnet-5": {
     "id": "model-claude-sonnet-5",
     "name": "Claude Sonnet 5",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.456Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.922Z",
         "up": true,
@@ -14569,22 +14561,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.501Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-zylo-1-0-spark": {
     "id": "model-zylo-1-0-spark",
     "name": "Zylo Spark 1.0",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:39.514Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:09.671Z",
         "up": true,
@@ -14816,22 +14808,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.501Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-zylo-1-0-orbit": {
     "id": "model-zylo-1-0-orbit",
     "name": "Zylo Orbit 1.0",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.177Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": true,
@@ -15061,6 +15053,14 @@
         "up": true,
         "ping": 0,
         "msg": "Stable — paid model (policy: not live-probed)",
+        "verified": true,
+        "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.502Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
         "verified": true,
         "maintenance": false
       }
@@ -15069,16 +15069,8 @@
   "model-zylo-1-0-cosmos": {
     "id": "model-zylo-1-0-cosmos",
     "name": "Zylo Cosmos 1.0",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.177Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": true,
@@ -15310,22 +15302,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.502Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-5-6-terra-pro": {
     "id": "model-gpt-5-6-terra-pro",
     "name": "GPT-5.6 Terra Pro",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:39.514Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:09.671Z",
         "up": true,
@@ -15557,22 +15549,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.502Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-5-6-sol": {
     "id": "model-gpt-5-6-sol",
     "name": "GPT-5.6 Sol",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.178Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": true,
@@ -15804,22 +15796,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.502Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-5-6-luna": {
     "id": "model-gpt-5-6-luna",
     "name": "GPT-5.6 Luna",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.102Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:13.756Z",
         "up": true,
@@ -16051,22 +16043,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.502Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-5-6-luna-pro": {
     "id": "model-gpt-5-6-luna-pro",
     "name": "GPT-5.6 Luna Pro",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.456Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.922Z",
         "up": true,
@@ -16298,22 +16290,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.502Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-5-6-terra": {
     "id": "model-gpt-5-6-terra",
     "name": "GPT-5.6 Terra",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.745Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -16545,22 +16537,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.502Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-5-6-sol-pro": {
     "id": "model-gpt-5-6-sol-pro",
     "name": "GPT-5.6 Sol Pro",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.102Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:13.756Z",
         "up": true,
@@ -16792,22 +16784,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.502Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-muse-spark-1-1": {
     "id": "model-muse-spark-1-1",
     "name": "Muse Spark 1.1",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.744Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -17039,22 +17031,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.502Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-grok-4-5": {
     "id": "model-grok-4-5",
     "name": "Grok 4.5",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.745Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -17286,22 +17278,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.502Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gemini-3-6-flash": {
     "id": "model-gemini-3-6-flash",
     "name": "Gemini 3.6 Flash",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.102Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:13.755Z",
         "up": true,
@@ -17533,22 +17525,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.502Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gemini-3-5-flash-lite": {
     "id": "model-gemini-3-5-flash-lite",
     "name": "Gemini 3.5 Flash Lite",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.456Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.922Z",
         "up": true,
@@ -17780,22 +17772,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.502Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-claude-opus-5": {
     "id": "model-claude-opus-5",
     "name": "Claude Opus 5",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.177Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": true,
@@ -18027,6 +18019,14 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.502Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
@@ -18035,14 +18035,6 @@
     "name": "Nemotron 3.5 Lightning 30B A3B",
     "uptime": 0,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:36.856Z",
-        "up": false,
-        "ping": 72,
-        "msg": "Down — HTTP 401: {\"error\":\"Key has been revoked: zk_8…\"}",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:04.649Z",
         "up": false,
@@ -18274,6 +18266,14 @@
         "msg": "Down — HTTP 401: {\"error\":\"Key has been revoked: zk_8…\"}",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.502Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
@@ -18282,14 +18282,6 @@
     "name": "Nemotron 3 Nano Omni 30B",
     "uptime": 0,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:37.529Z",
-        "up": false,
-        "ping": 71,
-        "msg": "Down — HTTP 401: {\"error\":\"Key has been revoked: zk_8…\"}",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:05.642Z",
         "up": false,
@@ -18521,6 +18513,14 @@
         "msg": "Down — HTTP 401: {\"error\":\"Key has been revoked: zk_8…\"}",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.502Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
@@ -18529,14 +18529,6 @@
     "name": "Poolside Laguna XS 2.1",
     "uptime": 0,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:38.214Z",
-        "up": false,
-        "ping": 85,
-        "msg": "Down — HTTP 401: {\"error\":\"Key has been revoked: zk_8…\"}",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:07.167Z",
         "up": false,
@@ -18768,22 +18760,22 @@
         "msg": "Down — HTTP 401: {\"error\":\"Key has been revoked: zk_8…\"}",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.502Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-6-astra-pro": {
     "id": "model-gpt-6-astra-pro",
     "name": "GPT-6 Astra Pro",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.177Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": true,
@@ -19015,22 +19007,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.503Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-latest": {
     "id": "model-gpt-latest",
     "name": "OpenAI GPT Latest",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.809Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:11.900Z",
         "up": true,
@@ -19262,22 +19254,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.503Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gemini-3-8-flash": {
     "id": "model-gemini-3-8-flash",
     "name": "Gemini 3.8 Flash",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.456Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -19509,22 +19501,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.503Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gemini-3-7-flash": {
     "id": "model-gemini-3-7-flash",
     "name": "Gemini 3.7 Flash",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.456Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -19756,22 +19748,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.503Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gemma-4-26b-a4b": {
     "id": "model-gemma-4-26b-a4b",
     "name": "Gemma 4 26B A4B",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.744Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -20003,22 +19995,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.503Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-grok-4-6": {
     "id": "model-grok-4-6",
     "name": "Grok 4.6",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.745Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -20250,22 +20242,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.503Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-claude-fable-5-1": {
     "id": "model-claude-fable-5-1",
     "name": "Claude Fable 5.1",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.809Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:11.900Z",
         "up": true,
@@ -20497,6 +20489,14 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.503Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
@@ -20505,14 +20505,6 @@
     "name": "GLM 5.3 Flash",
     "uptime": 0,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.809Z",
-        "up": false,
-        "ping": 30,
-        "msg": "Down — HTTP 401: {\"error\":\"Key has been revoked: zk_8…\"}",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:11.900Z",
         "up": false,
@@ -20744,22 +20736,22 @@
         "msg": "Down — HTTP 401: {\"error\":\"Key has been revoked: zk_8…\"}",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.503Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-claude-opus-5-5": {
     "id": "model-claude-opus-5-5",
     "name": "Claude Opus 5.5",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:38.215Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:07.167Z",
         "up": true,
@@ -20991,22 +20983,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.503Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-grok-4-7": {
     "id": "model-grok-4-7",
     "name": "Grok 4.7",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.744Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -21238,22 +21230,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.505Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-6-luna": {
     "id": "model-gpt-6-luna",
     "name": "GPT-6 Luna",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.745Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -21485,22 +21477,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.505Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-hy4-preview": {
     "id": "model-hy4-preview",
     "name": "Hy4 Preview",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.745Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -21732,22 +21724,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.505Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-mimo-v2-6-pro": {
     "id": "model-mimo-v2-6-pro",
     "name": "MiMo V2.6 Pro",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.177Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": true,
@@ -21979,22 +21971,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.505Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-mimo-v2-6-flash": {
     "id": "model-mimo-v2-6-flash",
     "name": "MiMo V2.6 Flash",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.456Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.922Z",
         "up": true,
@@ -22226,22 +22218,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.505Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-glm-5-3-flashx": {
     "id": "model-glm-5-3-flashx",
     "name": "GLM 5.3 FlashX",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.177Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": true,
@@ -22473,22 +22465,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.505Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-qwen-3-8-27b": {
     "id": "model-qwen-3-8-27b",
     "name": "Qwen 3.8 27B",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.177Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": true,
@@ -22720,6 +22712,14 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.505Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
@@ -22728,14 +22728,6 @@
     "name": "Nemotron 3.5 Bolt E4B",
     "uptime": 0,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:38.871Z",
-        "up": false,
-        "ping": 55,
-        "msg": "Down — HTTP 401: {\"error\":\"Key has been revoked: zk_8…\"}",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:08.549Z",
         "up": false,
@@ -22967,6 +22959,14 @@
         "msg": "Down — HTTP 401: {\"error\":\"Key has been revoked: zk_8…\"}",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.505Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
@@ -22975,14 +22975,6 @@
     "name": "Nemotron 3.5 Super VL 120B",
     "uptime": 0,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.455Z",
-        "up": false,
-        "ping": 46,
-        "msg": "Down — HTTP 401: {\"error\":\"Key has been revoked: zk_8…\"}",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": false,
@@ -23214,6 +23206,14 @@
         "msg": "Down — HTTP 401: {\"error\":\"Key has been revoked: zk_8…\"}",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.505Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
@@ -23222,14 +23222,6 @@
     "name": "Step 5 Preview",
     "uptime": 0,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:39.514Z",
-        "up": false,
-        "ping": 43,
-        "msg": "Down — HTTP 401: {\"error\":\"Key has been revoked: zk_8…\"}",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:09.671Z",
         "up": false,
@@ -23461,22 +23453,22 @@
         "msg": "Down — HTTP 401: {\"error\":\"Key has been revoked: zk_8…\"}",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.505Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-6-1-terra": {
     "id": "model-gpt-6-1-terra",
     "name": "GPT-6.1 Terra",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.455Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -23708,22 +23700,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.505Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-6-1-terra-pro": {
     "id": "model-gpt-6-1-terra-pro",
     "name": "GPT-6.1 Terra Pro",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.177Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": true,
@@ -23955,6 +23947,14 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.505Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
@@ -23963,14 +23963,6 @@
     "name": "Kimi K3.1 Pro",
     "uptime": 0,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.744Z",
-        "up": false,
-        "ping": 40,
-        "msg": "Down — HTTP 401: {\"error\":\"Key has been revoked: zk_8…\"}",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": false,
@@ -24202,22 +24194,22 @@
         "msg": "Down — HTTP 401: {\"error\":\"Key has been revoked: zk_8…\"}",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.506Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gemini-4-argon": {
     "id": "model-gemini-4-argon",
     "name": "Gemini 4 Argon",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.102Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:13.756Z",
         "up": true,
@@ -24449,22 +24441,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.506Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-6-1-sol": {
     "id": "model-gpt-6-1-sol",
     "name": "GPT-6.1 Sol",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.744Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -24696,22 +24688,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.506Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-6-1-sol-pro": {
     "id": "model-gpt-6-1-sol-pro",
     "name": "GPT-6.1 Sol Pro",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.177Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": true,
@@ -24943,22 +24935,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.506Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-claude-haiku-5-5": {
     "id": "model-claude-haiku-5-5",
     "name": "Claude Haiku 5.5",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.456Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -25190,6 +25182,14 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.506Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
@@ -25198,14 +25198,6 @@
     "name": "Mistral Large 4",
     "uptime": 0,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.102Z",
-        "up": false,
-        "ping": 45,
-        "msg": "Down — HTTP 401: {\"error\":\"Key has been revoked: zk_8…\"}",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:13.755Z",
         "up": false,
@@ -25437,22 +25429,22 @@
         "msg": "Down — HTTP 401: {\"error\":\"Key has been revoked: zk_8…\"}",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.506Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-claude-sonnet-5-5": {
     "id": "model-claude-sonnet-5-5",
     "name": "Claude Sonnet 5.5",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.456Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.922Z",
         "up": true,
@@ -25684,22 +25676,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.506Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-muse-spark-1-3": {
     "id": "model-muse-spark-1-3",
     "name": "Muse Spark 1.3",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.745Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -25931,22 +25923,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.506Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-fugu-ultra": {
     "id": "model-fugu-ultra",
     "name": "Fugu Ultra",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.456Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -26178,6 +26170,14 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.506Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
@@ -26186,14 +26186,6 @@
     "name": "MiniMax M3.1 Flash",
     "uptime": 0,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:36.183Z",
-        "up": false,
-        "ping": 142,
-        "msg": "Down — HTTP 401: {\"error\":\"Key has been revoked: zk_8…\"}",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:03.583Z",
         "up": false,
@@ -26425,22 +26417,22 @@
         "msg": "Down — HTTP 401: {\"error\":\"Key has been revoked: zk_8…\"}",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.506Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gemini-4-hydrogen": {
     "id": "model-gemini-4-hydrogen",
     "name": "Gemini 4 Hydrogen",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.745Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -26672,22 +26664,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.506Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gemini-4-carbon": {
     "id": "model-gemini-4-carbon",
     "name": "Gemini 4 Carbon",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.745Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -26919,22 +26911,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.506Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-claude-fable-5-2": {
     "id": "model-claude-fable-5-2",
     "name": "Claude Fable 5.2",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.456Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.922Z",
         "up": true,
@@ -27166,22 +27158,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.506Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-muse-ember": {
     "id": "model-muse-ember",
     "name": "Muse Ember",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.744Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -27413,22 +27405,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.506Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-ernie-light-dt-1-0": {
     "id": "model-ernie-light-dt-1-0",
     "name": "ERNIE Light DT 1.0",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.745Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -27660,22 +27652,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.506Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-inkling-2-small": {
     "id": "model-inkling-2-small",
     "name": "Inkling 2 Small",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.102Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:13.755Z",
         "up": true,
@@ -27907,22 +27899,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.506Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-lfm3-1-7b": {
     "id": "model-lfm3-1-7b",
     "name": "LFM3 1.7B",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.102Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:13.756Z",
         "up": true,
@@ -28154,22 +28146,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.506Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-hy4": {
     "id": "model-hy4",
     "name": "Hy4",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.744Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -28401,22 +28393,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.506Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-solar-pro-3": {
     "id": "model-solar-pro-3",
     "name": "Solar Pro 3",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.745Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.654Z",
         "up": true,
@@ -28648,22 +28640,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.506Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gemini-4-neon": {
     "id": "model-gemini-4-neon",
     "name": "Google: Gemini 4 Neon",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:36.184Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:03.583Z",
         "up": true,
@@ -28895,22 +28887,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.507Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-6-2-sol": {
     "id": "model-gpt-6-2-sol",
     "name": "OpenAI: GPT-6.2 Sol",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.177Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": true,
@@ -29142,22 +29134,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.507Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-muse-wonder": {
     "id": "model-muse-wonder",
     "name": "Meta: Muse Wonder",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:38.215Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:07.167Z",
         "up": true,
@@ -29389,22 +29381,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.507Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-6-2-astra-pro": {
     "id": "model-gpt-6-2-astra-pro",
     "name": "OpenAI: GPT-6.2 Astra Pro",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.456Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -29636,22 +29628,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.507Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-hy4-flash": {
     "id": "model-hy4-flash",
     "name": "Tencent: Hy4 flash",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.456Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -29883,22 +29875,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.507Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-muse-spark-open": {
     "id": "model-muse-spark-open",
     "name": "Meta: Muse Spark Open",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:37.529Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:05.642Z",
         "up": true,
@@ -30130,22 +30122,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.507Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-6-2-astra": {
     "id": "model-gpt-6-2-astra",
     "name": "OpenAI: GPT-6.2 Astra",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.102Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:13.755Z",
         "up": true,
@@ -30377,22 +30369,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.507Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-qwen4-max": {
     "id": "model-qwen4-max",
     "name": "Qwen: Qwen4 Max",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.455Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -30624,22 +30616,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.507Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-inkling-2-mini": {
     "id": "model-inkling-2-mini",
     "name": "Thinking Machines: Inkling 2 Mini",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:38.215Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:07.167Z",
         "up": true,
@@ -30871,22 +30863,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.507Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-6-2-sol-pro": {
     "id": "model-gpt-6-2-sol-pro",
     "name": "OpenAI: GPT-6.2 Sol Pro",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.456Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.922Z",
         "up": true,
@@ -31118,22 +31110,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.507Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-recraft-v4-1-flash-free": {
     "id": "model-recraft-v4-1-flash-free",
     "name": "Recraft V4.1 Flash (Free)",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.746Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — image model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.655Z",
         "up": true,
@@ -31365,22 +31357,22 @@
         "msg": "Stable — image model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.507Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-image-2": {
     "id": "model-gpt-image-2",
     "name": "GPT Image 2",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.746Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — image model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.655Z",
         "up": true,
@@ -31612,22 +31604,22 @@
         "msg": "Stable — image model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.507Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gpt-image-1-mini": {
     "id": "model-gpt-image-1-mini",
     "name": "GPT Image 1 Mini",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.746Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — image model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.655Z",
         "up": true,
@@ -31857,6 +31849,14 @@
         "up": true,
         "ping": 0,
         "msg": "Stable — image model (policy: not live-probed)",
+        "verified": true,
+        "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.507Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
         "verified": true,
         "maintenance": false
       }
@@ -31865,16 +31865,8 @@
   "model-nano-banana-2-1": {
     "id": "model-nano-banana-2-1",
     "name": "Nano Banana 2.1",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.746Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — image model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.655Z",
         "up": true,
@@ -32106,22 +32098,22 @@
         "msg": "Stable — image model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.507Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-gemini-3-1-flash-lite-image": {
     "id": "model-gemini-3-1-flash-lite-image",
     "name": "Gemini 3.1 Flash Lite Image",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.746Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — image model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.655Z",
         "up": true,
@@ -32353,22 +32345,22 @@
         "msg": "Stable — image model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.507Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-qwen-image-3": {
     "id": "model-qwen-image-3",
     "name": "Qwen Image 3",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.746Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — image model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.655Z",
         "up": true,
@@ -32600,22 +32592,22 @@
         "msg": "Stable — image model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.507Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-qwen-image-3-pro": {
     "id": "model-qwen-image-3-pro",
     "name": "Qwen Image 3 Pro",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.746Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — image model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.655Z",
         "up": true,
@@ -32847,22 +32839,22 @@
         "msg": "Stable — image model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.507Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-grok-imagine-image-2": {
     "id": "model-grok-imagine-image-2",
     "name": "Grok Imagine Image 2.0",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.746Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — image model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.655Z",
         "up": true,
@@ -33092,6 +33084,14 @@
         "up": true,
         "ping": 0,
         "msg": "Stable — image model (policy: not live-probed)",
+        "verified": true,
+        "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.507Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
         "verified": true,
         "maintenance": false
       }
@@ -33100,16 +33100,8 @@
   "model-seedream-5-0-pro": {
     "id": "model-seedream-5-0-pro",
     "name": "Seedream 5.0 Pro",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.746Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — image model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.655Z",
         "up": true,
@@ -33339,6 +33331,14 @@
         "up": true,
         "ping": 0,
         "msg": "Stable — image model (policy: not live-probed)",
+        "verified": true,
+        "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.507Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
         "verified": true,
         "maintenance": false
       }
@@ -33347,16 +33347,8 @@
   "model-mai-image-2-7": {
     "id": "model-mai-image-2-7",
     "name": "MAI Image 2.7",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.746Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — image model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.655Z",
         "up": true,
@@ -33588,22 +33580,22 @@
         "msg": "Stable — image model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.507Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-flux-2-pro": {
     "id": "model-flux-2-pro",
     "name": "Flux 2 Pro",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:42.746Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — image model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:14.655Z",
         "up": true,
@@ -33835,22 +33827,22 @@
         "msg": "Stable — image model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.508Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-solar-mini-4-5": {
     "id": "model-solar-mini-4-5",
     "name": "Solar Mini 4.5 (Preview)",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:39.514Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:09.671Z",
         "up": true,
@@ -34082,22 +34074,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.508Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-solar-pro-4-contributor": {
     "id": "model-solar-pro-4-contributor",
     "name": "Solar Pro 4 Contributor",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.177Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": true,
@@ -34329,22 +34321,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.508Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-mimo-v2-6-flash-mopd": {
     "id": "model-mimo-v2-6-flash-mopd",
     "name": "MiMo V2.6 Flash MOPD",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.177Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": true,
@@ -34576,22 +34568,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.508Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-lingsante-3-1-air-vl": {
     "id": "model-lingsante-3-1-air-vl",
     "name": "LingSante 3.1 Air VL",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.455Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -34823,22 +34815,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.508Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-daisyrose-27b": {
     "id": "model-daisyrose-27b",
     "name": "DaisyRose 27B",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:36.041Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:02.942Z",
         "up": true,
@@ -35070,22 +35062,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.508Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-qwen4-35b-a3b": {
     "id": "model-qwen4-35b-a3b",
     "name": "Qwen4 35B A3B",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.455Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -35317,22 +35309,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.508Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-minimax-m4": {
     "id": "model-minimax-m4",
     "name": "MiniMax M4",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:36.041Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:02.942Z",
         "up": true,
@@ -35564,22 +35556,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.508Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-glm-5-4": {
     "id": "model-glm-5-4",
     "name": "GLM 5.4",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:39.514Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:09.671Z",
         "up": true,
@@ -35811,22 +35803,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.508Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-ergo-1-0": {
     "id": "model-ergo-1-0",
     "name": "Amazon Ergo 1.0",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:41.455Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:12.921Z",
         "up": true,
@@ -36058,22 +36050,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.508Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-step-5": {
     "id": "model-step-5",
     "name": "Step 5",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.178Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": true,
@@ -36305,22 +36297,22 @@
         "msg": "Stable — paid model (policy: not live-probed)",
         "verified": true,
         "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.508Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
+        "verified": true,
+        "maintenance": false
       }
     ]
   },
   "model-ling-3-2-air": {
     "id": "model-ling-3-2-air",
     "name": "Ling 3.2 Air",
-    "uptime": 96.67,
+    "uptime": 93.33,
     "checks": [
-      {
-        "timestamp": "2026-12-08T09:38:40.177Z",
-        "up": true,
-        "ping": 0,
-        "msg": "Stable — paid model (policy: not live-probed)",
-        "verified": true,
-        "maintenance": false
-      },
       {
         "timestamp": "2026-12-08T23:00:10.938Z",
         "up": true,
@@ -36550,6 +36542,14 @@
         "up": true,
         "ping": 0,
         "msg": "Stable — paid model (policy: not live-probed)",
+        "verified": true,
+        "maintenance": false
+      },
+      {
+        "timestamp": "2026-12-21T11:28:40.508Z",
+        "up": false,
+        "ping": 0,
+        "msg": "API Down — HTTP 429",
         "verified": true,
         "maintenance": false
       }
